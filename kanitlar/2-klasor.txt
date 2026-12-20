@@ -1,0 +1,2 @@
+[1;34md[33mr[31mw[32mx[0m[33mr[31mw[32mx[33mr[1;90m-[0m[32mx[0m [1;90m-[0m [1;33mhaschad[0m [34m20 Ara 15:26[0m [36m/srv/[1;34mkulup[0m
+kulup:x:1001:haschad
