@@ -1,0 +1,4 @@
+total 4,0K
+-rw-r--r-- 1 haschad haschad 452 Ara 20 15:47 kulup-2026-12-20.tar.gz
+srv/kulup/
+srv/kulup/index.html
