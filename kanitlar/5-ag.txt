@@ -1,0 +1,11 @@
+LISTEN 0      511          0.0.0.0:8378      0.0.0.0:*
+HTTP/1.1 200 OK
+Server: nginx/1.30.9
+Date: Sun, 20 Dec 2026 12:45:33 GMT
+Content-Type: text/html
+Content-Length: 401
+Last-Modified: Sun, 20 Dec 2026 12:45:01 GMT
+Connection: keep-alive
+ETag: "6b27cdcd-191"
+Accept-Ranges: bytes
+
