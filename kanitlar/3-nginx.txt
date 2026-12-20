@@ -1,0 +1,6 @@
+● nginx.service - nginx web server
+     Loaded: loaded (/usr/lib/systemd/system/nginx.service; enabled; preset: disabled)
+     Active: active (running) since Sun 2026-12-20 15:33:27 +03; 24s ago
+ Invocation: 7f8528fd7dfd4378803431c0875ac52a
+    Process: 13406 ExecStart=/usr/bin/nginx (code=exited, status=0/SUCCESS)
+enabled
