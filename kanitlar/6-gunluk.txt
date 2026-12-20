@@ -1,0 +1,7 @@
+Ara 20 15:33:27 nitro systemd[1]: Starting nginx web server...
+Ara 20 15:33:27 nitro nginx[13406]: 2026/12/20 15:33:27 [warn] 13406#13406: could not build optimal types_hash, you should increase either types_hash_max_size: 1024 or types_hash_bucket_size: 64; ignoring types_hash_bucket_size
+Ara 20 15:33:27 nitro systemd[1]: Started nginx web server.
+Ara 20 15:45:50 nitro nginx[13408]: 2026/12/20 15:45:50 [error] 13408#13408: *2 open() "/srv/kulup/favicon.ico" failed (2: No such file or directory), client: 127.0.0.1, server: localhost, request: "GET /favicon.ico HTTP/1.1", host: "localhost:8378", referrer: "http://localhost:8378/"
+127.0.0.1 - - [20/Dec/2026:15:45:33 +0300] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.24.0"
+127.0.0.1 - - [20/Dec/2026:15:45:50 +0300] "GET / HTTP/1.1" 200 401 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+127.0.0.1 - - [20/Dec/2026:15:45:50 +0300] "GET /favicon.ico HTTP/1.1" 404 153 "http://localhost:8378/" "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
