@@ -1,0 +1,2 @@
+*/5 * * * * "/home/haschad/Documents/Dersler/3. yariyil/Bilişim Sistemler AVT/kulup-sunucu/duyuru.sh"
+-rwxr-xr-x 1 haschad haschad 522 Ara 20 15:37 duyuru.sh
